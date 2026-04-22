@@ -1,0 +1,505 @@
+
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Es Bellezza 艾絲蒔莉莎 — 品牌夥伴專區</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=DM+Sans:wght@300;400;500&family=Noto+Serif+TC:wght@300;400&family=Noto+Sans+TC:wght@300;400&display=swap" rel="stylesheet">
+<style>
+:root {
+  /* 母品牌 — 粉玫瑰本我美人 */
+  --bg:       #faf7f5;
+  --bg2:      #f3efec;
+  --bg3:      #ede5e0;
+  --rose:     #b23f69;   /* GogoShop 按鈕強調色 */
+  --rose-d:   #520e2e;   /* GogoShop 文字強調色 */
+  --rose-l:   #e8c4d0;
+  --text:     #2d1a20;
+  --textm:    #7a5060;
+  --textl:    #b08090;
+  --brd:      rgba(178,63,105,0.15);
+  --brd2:     rgba(178,63,105,0.28);
+
+  /* BLxES 育髮 — 深海藍 */
+  --hair-bg:    #f0f5fa;
+  --hair-bg2:   #e2edf5;
+  --hair-c:     #1a5f8a;
+  --hair-cd:    #0d3a5a;
+  --hair-cl:    #a8cce0;
+  --hair-brd:   rgba(26,95,138,0.18);
+  --hair-text:  #0d2a3a;
+  --hair-textm: #3a6880;
+
+  /* 護膚 — 薰衣草紫 */
+  --skin-bg:    #f5f0fa;
+  --skin-bg2:   #ede5f5;
+  --skin-c:     #7c4fa0;
+  --skin-cd:    #4a2a6a;
+  --skin-cl:    #d4b8e8;
+  --skin-brd:   rgba(124,79,160,0.18);
+  --skin-text:  #2a1040;
+  --skin-textm: #6040808;
+
+  /* 口服調理 — 森林綠 */
+  --well-bg:    #f0f7f2;
+  --well-bg2:   #e0f0e5;
+  --well-c:     #2a7a4a;
+  --well-cd:    #164a2a;
+  --well-cl:    #a8d8b8;
+  --well-brd:   rgba(42,122,74,0.18);
+  --well-text:  #0d2a18;
+  --well-textm: #3a6a50;
+
+  --fd: 'Cormorant Garamond', serif;
+  --fb: 'DM Sans', sans-serif;
+  --fzs: 'Noto Serif TC', serif;
+  --fzn: 'Noto Sans TC', sans-serif;
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box }
+html { scroll-behavior: smooth }
+body { background: var(--bg); color: var(--text); font-family: var(--fb); overflow-x: hidden }
+
+/* NAV */
+nav { position:fixed; top:0; left:0; right:0; z-index:100; padding:1.2rem 5%; display:flex; align-items:center; justify-content:space-between; background:rgba(250,247,245,0.94); backdrop-filter:blur(20px); border-bottom:1px solid var(--brd); transition:.3s }
+.nl-zh { font-family:var(--fzs); font-size:.68rem; letter-spacing:.3em; color:var(--rose) }
+.nl-en { font-family:var(--fd); font-size:1.3rem; letter-spacing:.15em; color:var(--text); font-weight:300 }
+.nlinks { display:flex; gap:2rem; list-style:none }
+.nlinks a { font-family:var(--fzn); font-size:.78rem; color:var(--textm); text-decoration:none; transition:.3s; letter-spacing:.05em }
+.nlinks a:hover { color:var(--rose) }
+.nright { display:flex; align-items:center; gap:1.2rem }
+.ls { display:flex; gap:.3rem; background:rgba(178,63,105,.06); border:1px solid var(--brd); border-radius:20px; padding:.2rem }
+.lb { font-size:.68rem; padding:.25rem .7rem; border-radius:14px; border:none; background:transparent; color:var(--textm); cursor:pointer; transition:.3s; font-family:var(--fb) }
+.lb.act { background:var(--rose); color:#fff }
+.ncta { font-size:.72rem; letter-spacing:.1em; padding:.5rem 1.2rem; border:1px solid var(--rose); border-radius:2px; color:var(--rose); text-decoration:none; transition:.3s; font-family:var(--fzn) }
+.ncta:hover { background:var(--rose); color:#fff }
+
+/* HERO */
+#hero { min-height:100vh; display:flex; align-items:center; position:relative; overflow:hidden; padding:0 5% }
+.hbg { position:absolute; inset:0; background:
+  radial-gradient(ellipse 55% 70% at 80% 45%, rgba(232,196,208,.4) 0%, transparent 60%),
+  radial-gradient(ellipse 40% 55% at 15% 30%, rgba(237,229,224,.6) 0%, transparent 50%),
+  var(--bg) }
+.hgrid { position:absolute; inset:0; background-image:
+  linear-gradient(rgba(178,63,105,.03) 1px, transparent 1px),
+  linear-gradient(90deg, rgba(178,63,105,.03) 1px, transparent 1px);
+  background-size:65px 65px }
+.hc { position:relative; z-index:2; max-width:660px; animation:fi 1.2s ease-out forwards }
+@keyframes fi { from{opacity:0;transform:translateY(28px)} to{opacity:1;transform:translateY(0)} }
+.hew { font-size:.68rem; letter-spacing:.45em; color:var(--rose); margin-bottom:1.5rem; display:flex; align-items:center; gap:.8rem }
+.hew::before { content:''; width:36px; height:1px; background:var(--rose) }
+.ht1 { font-family:var(--fzs); font-size:clamp(2rem,5vw,3.2rem); font-weight:300; line-height:1.4; margin-bottom:.4rem }
+.ht2 { font-family:var(--fd); font-size:clamp(1.1rem,2.5vw,1.8rem); font-weight:300; font-style:italic; color:var(--rose); margin-bottom:2rem; letter-spacing:.05em }
+.hd { font-family:var(--fzn); font-size:.9rem; line-height:1.95; color:var(--textm); max-width:500px; margin-bottom:2.8rem }
+.hact { display:flex; gap:1rem; flex-wrap:wrap }
+.btn-p { padding:.85rem 2rem; background:var(--rose); color:#fff; font-family:var(--fzn); font-size:.78rem; letter-spacing:.12em; text-decoration:none; border-radius:2px; transition:.3s }
+.btn-p:hover { background:var(--rose-d) }
+.btn-g { padding:.85rem 2rem; border:1px solid var(--brd2); color:var(--textm); font-family:var(--fzn); font-size:.78rem; letter-spacing:.12em; text-decoration:none; border-radius:2px; transition:.3s }
+.btn-g:hover { border-color:var(--rose); color:var(--rose) }
+.hr { position:absolute; right:5%; top:50%; transform:translateY(-50%); display:flex; flex-direction:column; gap:1.8rem; animation:fi 1.5s .3s ease-out both }
+.hst { text-align:right; border-right:2px solid var(--rose); padding-right:1.4rem }
+.hsn { font-family:var(--fd); font-size:2.5rem; font-weight:300; color:var(--rose); line-height:1 }
+.hsl { font-family:var(--fzn); font-size:.68rem; color:var(--textm); letter-spacing:.08em; margin-top:.3rem }
+
+/* SECTION COMMON */
+.sl { font-size:.62rem; letter-spacing:.5em; text-transform:uppercase; margin-bottom:.8rem; display:flex; align-items:center; gap:.7rem }
+.sl::before { content:''; width:28px; height:1px }
+.sl.rose { color:var(--rose) } .sl.rose::before { background:var(--rose) }
+.sl.hair { color:var(--hair-c) } .sl.hair::before { background:var(--hair-c) }
+.sl.skin { color:var(--skin-c) } .sl.skin::before { background:var(--skin-c) }
+.sl.well { color:var(--well-c) } .sl.well::before { background:var(--well-c) }
+.st1 { font-family:var(--fzs); font-size:clamp(1.5rem,3vw,2.2rem); font-weight:300; line-height:1.4; margin-bottom:.3rem }
+.st2 { font-family:var(--fd); font-size:clamp(.9rem,1.8vw,1.3rem); font-style:italic; margin-bottom:2.5rem }
+
+/* BRAND */
+#brand { padding:7rem 5%; background:var(--bg) }
+.bg2 { display:grid; grid-template-columns:1fr 1fr; gap:4.5rem; align-items:start; margin-top:3.5rem }
+.bt p { font-family:var(--fzn); font-size:.88rem; line-height:2; color:var(--textm); margin-bottom:1.4rem }
+.bp3 { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem }
+.pc { padding:1.8rem 1.2rem; border:1px solid var(--brd); border-radius:8px; text-align:center; transition:.4s; background:#fff }
+.pc:hover { border-color:var(--rose); background:rgba(178,63,105,.04); transform:translateY(-4px); box-shadow:0 12px 30px rgba(178,63,105,.1) }
+.pi { font-size:1.6rem; margin-bottom:.8rem }
+.ptl { font-family:var(--fzs); font-size:.9rem; color:var(--rose); margin-bottom:.4rem }
+.pd { font-family:var(--fzn); font-size:.75rem; color:var(--textm); line-height:1.7 }
+
+/* PRODUCTS */
+#products { padding:6rem 5%; background:var(--bg2); border-top:1px solid var(--brd) }
+.pls { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1.8rem; margin-top:3.5rem }
+.plc { border:1px solid; border-radius:8px; padding:2.2rem; text-decoration:none; display:block; transition:.4s; background:#fff }
+.plc.h { border-color:var(--hair-brd); color:var(--hair-text) }
+.plc.s { border-color:var(--skin-brd); color:var(--skin-text) }
+.plc.w { border-color:var(--well-brd); color:var(--well-text) }
+.plc.h:hover { border-color:var(--hair-c); box-shadow:0 16px 40px rgba(26,95,138,.12); transform:translateY(-5px) }
+.plc.s:hover { border-color:var(--skin-c); box-shadow:0 16px 40px rgba(124,79,160,.12); transform:translateY(-5px) }
+.plc.w:hover { border-color:var(--well-c); box-shadow:0 16px 40px rgba(42,122,74,.12); transform:translateY(-5px) }
+.plt { font-size:.62rem; letter-spacing:.25em; text-transform:uppercase; margin-bottom:.8rem; padding:.3rem .8rem; border-radius:2px; display:inline-block }
+.h .plt { background:rgba(26,95,138,.1); color:var(--hair-c) }
+.s .plt { background:rgba(124,79,160,.1); color:var(--skin-c) }
+.w .plt { background:rgba(42,122,74,.1); color:var(--well-c) }
+.pln1 { font-family:var(--fzs); font-size:1.2rem; font-weight:300; margin-bottom:.25rem }
+.pln2 { font-family:var(--fd); font-size:.85rem; font-style:italic; margin-bottom:1.1rem; opacity:.6 }
+.pld { font-family:var(--fzn); font-size:.78rem; line-height:1.85; margin-bottom:1.3rem; opacity:.75 }
+.pla { font-size:.72rem; letter-spacing:.12em; opacity:.5; transition:.3s }
+.plc:hover .pla { opacity:1 }
+.h .pla { color:var(--hair-c) }
+.s .pla { color:var(--skin-c) }
+.w .pla { color:var(--well-c) }
+
+/* BLXES — 深海藍 */
+#blxes { background:var(--hair-bg); padding:7rem 5%; position:relative; overflow:hidden; border-top:3px solid var(--hair-c) }
+.xbg { position:absolute; inset:0; background:
+  radial-gradient(ellipse 50% 60% at 85% 20%, rgba(26,95,138,.1) 0%, transparent 60%),
+  radial-gradient(ellipse 40% 50% at 12% 80%, rgba(13,58,90,.07) 0%, transparent 50%) }
+.xh { position:relative; z-index:2; display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:start; margin-bottom:5rem }
+.xtag { display:inline-flex; align-items:center; font-size:.62rem; letter-spacing:.28em; color:var(--hair-c); border:1px solid var(--hair-brd); padding:.35rem 1rem; border-radius:2px; margin-bottom:1.5rem; background:rgba(26,95,138,.06) }
+.xt1 { font-family:var(--fzs); font-size:clamp(1.7rem,3.5vw,2.6rem); font-weight:300; color:var(--hair-text); line-height:1.4; margin-bottom:.4rem }
+.xt2 { font-family:var(--fd); font-size:clamp(.95rem,2vw,1.4rem); font-style:italic; color:var(--hair-c); margin-bottom:1.8rem }
+.xd { font-family:var(--fzn); font-size:.88rem; line-height:2; color:var(--hair-textm) }
+.sg { display:grid; grid-template-columns:1fr 1fr; gap:1.2rem }
+.sc { padding:1.8rem; border:1px solid var(--hair-brd); border-radius:8px; background:#fff; text-align:center; transition:.4s }
+.sc:hover { border-color:var(--hair-c); box-shadow:0 8px 25px rgba(26,95,138,.12) }
+.sn { font-family:var(--fd); font-size:clamp(1.8rem,4vw,2.8rem); font-weight:300; color:var(--hair-c); line-height:1; margin-bottom:.4rem }
+.slz { font-family:var(--fzn); font-size:.75rem; color:var(--hair-textm); line-height:1.5 }
+.sle { font-family:var(--fb); font-size:.62rem; color:var(--hair-cl); margin-top:.25rem }
+.fg { position:relative; z-index:2; display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem; margin-bottom:4rem }
+.fc { padding:1.8rem; border:1px solid var(--hair-brd); border-radius:8px; background:#fff; transition:.4s }
+.fc:hover { border-color:var(--hair-c); transform:translateY(-4px); box-shadow:0 10px 28px rgba(26,95,138,.1) }
+.fn { font-family:var(--fd); font-size:2.2rem; font-weight:300; color:rgba(26,95,138,.18); line-height:1; margin-bottom:.7rem }
+.ftl { font-family:var(--fzs); font-size:.95rem; color:var(--hair-c); margin-bottom:.7rem; font-weight:300 }
+.fd2 { font-family:var(--fzn); font-size:.78rem; line-height:1.85; color:var(--hair-textm) }
+.cs { position:relative; z-index:2; padding:2.5rem; border:1px solid var(--hair-brd); border-radius:8px; background:#fff; margin-bottom:4rem }
+.ct { font-family:var(--fzs); font-size:1.05rem; color:var(--hair-text); margin-bottom:1.8rem; font-weight:300 }
+.cg { display:grid; grid-template-columns:repeat(4,1fr); gap:1.2rem }
+.ci { text-align:center; padding:1.4rem 1rem; border:1px solid var(--hair-brd); border-radius:6px; transition:.3s; background:var(--hair-bg) }
+.ci:hover { border-color:var(--hair-c); background:rgba(26,95,138,.05) }
+.cb { font-family:var(--fd); font-size:1.05rem; color:var(--hair-c); margin-bottom:.4rem }
+.cn { font-family:var(--fzn); font-size:.68rem; color:var(--hair-textm); line-height:1.6 }
+.bas { position:relative; z-index:2 }
+.bat { font-family:var(--fzs); font-size:1.2rem; color:var(--hair-text); margin-bottom:.4rem; font-weight:300 }
+.bas2 { font-family:var(--fzn); font-size:.78rem; color:var(--hair-cl); margin-bottom:1.8rem }
+.bag { display:grid; grid-template-columns:repeat(3,1fr); gap:1.2rem }
+.bac { border:1px solid var(--hair-brd); border-radius:8px; overflow:hidden; transition:.4s; background:#fff }
+.bac:hover { border-color:var(--hair-c); transform:translateY(-4px); box-shadow:0 10px 28px rgba(26,95,138,.1) }
+.bap { height:180px; display:grid; grid-template-columns:1fr 1fr }
+.bab { background:linear-gradient(135deg,var(--hair-bg2),var(--hair-cl)); display:flex; align-items:center; justify-content:center; font-size:.6rem; letter-spacing:.18em; color:var(--hair-textm) }
+.baa { background:linear-gradient(135deg,rgba(26,95,138,.2),rgba(13,58,90,.12)); display:flex; align-items:center; justify-content:center; font-size:.6rem; letter-spacing:.18em; color:var(--hair-c); border-left:1px solid var(--hair-brd) }
+.bai { padding:1.1rem }
+.bait { font-family:var(--fzn); font-size:.82rem; color:var(--hair-text); margin-bottom:.25rem }
+.baim { font-size:.68rem; color:var(--hair-cl) }
+
+/* INGREDIENTS */
+#ingredients { background:var(--hair-bg2); padding:5.5rem 5% }
+.ig2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(250px,1fr)); gap:1.2rem; margin-top:3rem }
+.ic { padding:1.8rem; border:1px solid var(--hair-brd); border-radius:8px; background:#fff; transition:.4s }
+.ic:hover { border-color:var(--hair-c); transform:translateY(-4px); box-shadow:0 10px 28px rgba(26,95,138,.1) }
+.ity { font-size:.6rem; letter-spacing:.28em; color:var(--hair-c); margin-bottom:.7rem; text-transform:uppercase }
+.in { font-family:var(--fd); font-size:1.05rem; color:var(--hair-text); margin-bottom:.2rem }
+.inz { font-family:var(--fzn); font-size:.74rem; color:var(--hair-cl); margin-bottom:.9rem }
+.id { font-family:var(--fzn); font-size:.78rem; line-height:1.85; color:var(--hair-textm) }
+
+/* SCIENCE */
+#science { padding:7rem 5%; background:var(--bg2); border-top:1px solid var(--brd) }
+.scg { display:grid; grid-template-columns:1fr 1fr; gap:5rem; align-items:start; margin-top:3rem }
+.tl { position:relative; padding-left:2rem }
+.tl::before { content:''; position:absolute; left:0; top:0; bottom:0; width:1px; background:linear-gradient(to bottom,var(--rose),transparent) }
+.ti { position:relative; padding-bottom:2.3rem; opacity:0; transform:translateX(-18px); transition:.6s }
+.ti.vis { opacity:1; transform:translateX(0) }
+.ti::before { content:''; position:absolute; left:-2.22rem; top:.35rem; width:6px; height:6px; border-radius:50%; background:var(--rose); box-shadow:0 0 8px rgba(178,63,105,.5) }
+.ty { font-family:var(--fd); font-size:.72rem; color:var(--rose); letter-spacing:.2em; margin-bottom:.35rem }
+.te { font-family:var(--fzs); font-size:.9rem; color:var(--text); margin-bottom:.35rem; font-weight:300 }
+.td { font-family:var(--fzn); font-size:.75rem; color:var(--textm); line-height:1.75 }
+.dv { display:flex; flex-direction:column; gap:1.8rem }
+.db { opacity:0; transform:translateY(12px); transition:.5s }
+.db.vis { opacity:1; transform:translateY(0) }
+.dbh { display:flex; justify-content:space-between; align-items:baseline; margin-bottom:.5rem }
+.dbl { font-family:var(--fzn); font-size:.8rem; color:var(--textm) }
+.dbv { font-family:var(--fd); font-size:1.15rem; color:var(--hair-c); font-weight:300 }
+.dbt { height:3px; background:rgba(26,95,138,.1); border-radius:2px; overflow:hidden }
+.dbf { height:100%; border-radius:2px; background:linear-gradient(90deg,var(--hair-c),var(--hair-cd)); width:0; transition:width 1.5s cubic-bezier(.4,0,.2,1) }
+
+/* CONTACT */
+#contact { padding:7rem 5%; text-align:center; position:relative; overflow:hidden; background:var(--bg) }
+.cbg { position:absolute; inset:0; background:radial-gradient(ellipse 60% 65% at 50% 50%,rgba(178,63,105,.06) 0%,transparent 70%) }
+.cc { position:relative; z-index:2; max-width:580px; margin:0 auto }
+.ctz { font-family:var(--fzs); font-size:clamp(1.5rem,3vw,2rem); font-weight:300; margin-bottom:.35rem }
+.cte { font-family:var(--fd); font-size:1.1rem; font-style:italic; color:var(--rose); margin-bottom:1.4rem }
+.cde { font-family:var(--fzn); font-size:.85rem; line-height:1.95; color:var(--textm); margin-bottom:2.5rem }
+.cms { display:flex; justify-content:center; gap:1.2rem; flex-wrap:wrap }
+.cm { padding:1rem 1.8rem; border:1px solid var(--brd); border-radius:6px; color:var(--textm); text-decoration:none; font-family:var(--fzn); font-size:.78rem; letter-spacing:.08em; transition:.3s; display:flex; align-items:center; gap:.5rem; background:#fff }
+.cm:hover { border-color:var(--rose); color:var(--rose); box-shadow:0 4px 15px rgba(178,63,105,.1) }
+
+/* FOOTER */
+footer { padding:2.5rem 5%; border-top:1px solid var(--brd); display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:1rem; background:var(--bg2) }
+.fb2 { font-family:var(--fd); font-size:1.1rem; color:var(--rose); font-weight:300; letter-spacing:.15em }
+.fi { font-family:var(--fzn); font-size:.7rem; color:var(--textm); text-align:right; line-height:1.8 }
+.gd { width:50px; height:1px; background:var(--rose); margin:1.8rem auto; opacity:.3 }
+
+/* REVEAL */
+.rev { opacity:0; transform:translateY(22px); transition:opacity .7s ease,transform .7s ease }
+.rev.vis { opacity:1; transform:translateY(0) }
+
+/* SECTION COLOR STRIPE */
+.stripe-hair { border-top:3px solid var(--hair-c) }
+.stripe-skin { border-top:3px solid var(--skin-c) }
+.stripe-well { border-top:3px solid var(--well-c) }
+.stripe-rose { border-top:3px solid var(--rose) }
+
+@media(max-width:900px) { .nlinks,.hr{display:none} .bg2,.xh,.scg{grid-template-columns:1fr;gap:2.5rem} .fg,.cg{grid-template-columns:1fr 1fr} .bag,.sg{grid-template-columns:1fr 1fr} .bp3{grid-template-columns:1fr} }
+@media(max-width:600px) { nav{padding:1rem 4%} section,#hero{padding-left:4%;padding-right:4%} .fg,.cg,.sg,.bag,.bp3{grid-template-columns:1fr} .pls{grid-template-columns:1fr} footer{flex-direction:column;text-align:center} .fi{text-align:center} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div>
+    <div class="nl-zh">艾絲蒔莉莎</div>
+    <div class="nl-en">Es Bellezza</div>
+  </div>
+  <ul class="nlinks">
+    <li><a href="#brand" class="t" data-zh="品牌故事" data-en="Brand">品牌故事</a></li>
+    <li><a href="#products" class="t" data-zh="產品線" data-en="Products">產品線</a></li>
+    <li><a href="#blxes" class="t" data-zh="BLxES 育髮" data-en="BLxES">BLxES 育髮</a></li>
+    <li><a href="#science" class="t" data-zh="科學實力" data-en="Science">科學實力</a></li>
+    <li><a href="#contact" class="t" data-zh="合作洽詢" data-en="Contact">合作洽詢</a></li>
+  </ul>
+  <div class="nright">
+    <div class="ls">
+      <button class="lb act" onclick="sl('zh')">中文</button>
+      <button class="lb" onclick="sl('en')">EN</button>
+    </div>
+    <a href="#contact" class="ncta t" data-zh="申請合作" data-en="Partner With Us">申請合作</a>
+  </div>
+</nav>
+
+<!-- HERO — 粉玫瑰母品牌 -->
+<section id="hero">
+  <div class="hbg"></div>
+  <div class="hgrid"></div>
+  <div class="hc">
+    <div class="hew t" data-zh="醫學 · 營養學 · 生技" data-en="Medicine · Nutrition · Biotech">醫學 · 營養學 · 生技</div>
+    <h1 class="ht1 t" data-zh="專為女人而生" data-en="Born for Women">專為女人而生</h1>
+    <div class="ht2 t" data-zh="獻給感性與知性的妳" data-en="For the Sensible &amp; Intelligent You">獻給感性與知性的妳</div>
+    <p class="hd t"
+       data-zh="我們是來自醫學、營養學及生技的專業團隊，深信頭皮是臉皮的延伸。從外泌體到後生元，Es Bellezza 以細胞層級的科技，讓現代女性輕鬆、科學、有效地變美麗。"
+       data-en="A team from medicine, nutrition &amp; biotechnology. From exosomes to postbiotics — Es Bellezza uses cellular-level science so modern women can flourish.">
+       我們是來自醫學、營養學及生技的專業團隊，深信頭皮是臉皮的延伸。從外泌體到後生元，Es Bellezza 以細胞層級的科技，讓現代女性輕鬆、科學、有效地變美麗。
+    </p>
+    <div class="hact">
+      <a href="#blxes" class="btn-p t" data-zh="了解 BLxES 育髮" data-en="Explore BLxES">了解 BLxES 育髮</a>
+      <a href="#contact" class="btn-g t" data-zh="申請合作資料" data-en="Request Partnership Info">申請合作資料</a>
+    </div>
+  </div>
+  <div class="hr">
+    <div class="hst"><div class="hsn">114%</div><div class="hsl t" data-zh="毛囊細胞增生率" data-en="Follicle Cell Proliferation">毛囊細胞增生率</div></div>
+    <div class="hst"><div class="hsn">4hr</div><div class="hsl t" data-zh="滲透至真皮層" data-en="Dermis Penetration">滲透至真皮層</div></div>
+    <div class="hst"><div class="hsn" style="font-size:1.8rem">INCI</div><div class="hsl t" data-zh="國際認證 · 台灣首例" data-en="Certified · Taiwan First">國際認證 · 台灣首例</div></div>
+  </div>
+</section>
+
+<!-- BRAND — 粉玫瑰 -->
+<section id="brand" style="padding:7rem 5%" class="stripe-rose">
+  <div class="sl rose t" data-zh="品牌故事" data-en="Our Story">品牌故事</div>
+  <h2 class="st1 t" data-zh="本我美人" data-en="True Beauty Within">本我美人</h2>
+  <div class="st2" style="color:var(--rose)">Es Bellezza · Made in Taiwan</div>
+  <div class="bg2">
+    <div class="bt rev">
+      <p class="t" data-zh="我們相信美麗不是表面的，而是從細胞深處生長出來的。Es Bellezza 由醫學、營養學、生技三大領域的專家共同創立，以最前沿的生物科技，為女性打造從頭皮到肌膚的完整修護體系。" data-en="We believe beauty grows from deep within your cells. Es Bellezza was founded by specialists across medicine, nutrition, and biotechnology, building a complete restoration system from scalp to skin.">我們相信美麗不是表面的，而是從細胞深處生長出來的。Es Bellezza 由醫學、營養學、生技三大領域的專家共同創立，以最前沿的生物科技，為女性打造從頭皮到肌膚的完整修護體系。</p>
+      <p class="t" data-zh="頭皮是臉皮的延伸。當毛囊健康，頭皮與臉皮一起 UP。這不只是護膚，是對自己身體最深層的投資。" data-en="The scalp is an extension of the face. When your follicles thrive, scalp and skin both rise. This isn't just skincare — it's the deepest investment in yourself.">頭皮是臉皮的延伸。當毛囊健康，頭皮與臉皮一起 UP。這不只是護膚，是對自己身體最深層的投資。</p>
+    </div>
+    <div class="bp3 rev">
+      <div class="pc"><div class="pi">🔬</div><div class="ptl t" data-zh="訊號" data-en="Signal">訊號</div><div class="pd t" data-zh="毛囊幹細胞外泌體、植物類泌體——直接傳遞細胞再生訊號" data-en="Hair follicle stem cell exosomes &amp; plant vesicles — direct cellular regeneration signals">毛囊幹細胞外泌體、植物類泌體——直接傳遞細胞再生訊號</div></div>
+      <div class="pc"><div class="pi">⚡</div><div class="ptl t" data-zh="能量" data-en="Energy">能量</div><div class="pd t" data-zh="谷脫甘肽、精胺酸、銀杏——為細胞提供充足的修復能量" data-en="Glutathione, L-Arginine, Ginkgo — fueling cellular repair">谷脫甘肽、精胺酸、銀杏——為細胞提供充足的修復能量</div></div>
+      <div class="pc"><div class="pi">🌿</div><div class="ptl t" data-zh="原料" data-en="Material">原料</div><div class="pd t" data-zh="正矽酸、後生元、膠原蛋白——建構健康毛囊的基礎原料" data-en="Orthosilicic acid, postbiotics, collagen — essential building blocks">正矽酸、後生元、膠原蛋白——建構健康毛囊的基礎原料</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- PRODUCTS — 三色產品線 -->
+<section id="products">
+  <div class="rev">
+    <div class="sl rose t" data-zh="產品線" data-en="Product Lines">產品線</div>
+    <h2 class="st1 t" data-zh="三大核心系列" data-en="Three Core Lines">三大核心系列</h2>
+    <div class="st2" style="color:var(--rose)">Complete Cellular Beauty System</div>
+  </div>
+  <div class="pls">
+    <a href="#blxes" class="plc h rev">
+      <div class="plt t" data-zh="育髮科技" data-en="Hair Science">育髮科技</div>
+      <div class="pln1 t" data-zh="BLxES 育髮系列" data-en="BLxES Hair Line">BLxES 育髮系列</div>
+      <div class="pln2" style="color:var(--hair-c)">EsSecretome HF · 絲立複方 · 洗護精華</div>
+      <div class="pld" style="color:var(--hair-textm)" data-zh="全球首例 INCI 認證毛囊幹細胞外泌體。4小時滲透真皮，72小時毛囊細胞增生114%。適用所有類型落髮。" data-en="World's first INCI-certified follicle stem cell exosome. 4hr dermis penetration, 114% cell proliferation in 72hr.">全球首例 INCI 認證毛囊幹細胞外泌體。4小時滲透真皮，72小時毛囊細胞增生114%。適用所有類型落髮。</div>
+      <div class="pla t" data-zh="深海藍 · 科技育髮 →" data-en="Deep Blue · Hair Science →">深海藍 · 科技育髮 →</div>
+    </a>
+    <a href="#contact" class="plc s rev" style="transition-delay:.1s">
+      <div class="plt t" data-zh="肌膚修護" data-en="Skin Restoration">肌膚修護</div>
+      <div class="pln1 t" data-zh="ES BELLEZZA 護膚系列" data-en="ES BELLEZZA Skin Line">ES BELLEZZA 護膚系列</div>
+      <div class="pln2" style="color:var(--skin-c)">植泌奇蹟水 · 女神鑽石美肌 · 蠶絲精華</div>
+      <div class="pld" style="color:var(--skin-textm)" data-zh="三種植物類泌體結合鑽石微晶技術，細胞層級肌膚煥新。毛孔收細、色沉淡化、七日煥顏。" data-en="Three plant vesicles combined with diamond microcrystal technology. Pore refinement, pigmentation fading, 7-day renewal.">三種植物類泌體結合鑽石微晶技術，細胞層級肌膚煥新。毛孔收細、色沉淡化、七日煥顏。</div>
+      <div class="pla t" data-zh="薰衣草紫 · 細胞護膚 →" data-en="Lavender · Cellular Skincare →">薰衣草紫 · 細胞護膚 →</div>
+    </a>
+    <a href="#contact" class="plc w rev" style="transition-delay:.2s">
+      <div class="plt t" data-zh="口服調理" data-en="Oral Wellness">口服調理</div>
+      <div class="pln1 t" data-zh="口服育髮保養" data-en="Oral Hair Supplements">口服育髮保養</div>
+      <div class="pln2" style="color:var(--well-c)">絲立複方膠囊 · 美美C複方膠囊</div>
+      <div class="pld" style="color:var(--well-textm)" data-zh="專利正矽酸、甘胺酸鋅、高濃度銀杏——有效成分濃度比生髮診所配方高3-5倍。" data-en="Patented orthosilicic acid, glycine zinc, high-dose ginkgo — 3-5x the concentration of hair clinic formulas.">專利正矽酸、甘胺酸鋅、高濃度銀杏——有效成分濃度比生髮診所配方高3-5倍。</div>
+      <div class="pla t" data-zh="森林綠 · 口服調理 →" data-en="Forest Green · Oral Care →">森林綠 · 口服調理 →</div>
+    </a>
+  </div>
+</section>
+
+<!-- BLXES — 深海藍 -->
+<section id="blxes">
+  <div class="xbg"></div>
+  <div class="xh">
+    <div class="rev">
+      <div class="xtag">BLxES EsSecretome HF</div>
+      <h2 class="xt1 t" data-zh="源自毛囊，用於毛囊" data-en="From Follicle, For Follicle">源自毛囊，用於毛囊</h2>
+      <div class="xt2 t" data-zh="靶向式育髮活化因子" data-en="Targeted Hair Growth Activating Factor">靶向式育髮活化因子</div>
+      <p class="xd t" data-zh="BLxES 髮根活化精華（小灰瓶）是全球首例通過國際INCI認證的人類真皮乳突幹細胞外泌體，由工業技術研究院幹細胞技術驗證，並擁有美國製程專利。源自毛囊用於毛囊，真正的靶向式育髮。適用雄性禿、圓形禿、休止期落髮及植髮後保養。" data-en="BLxES EsSecretome HF is the world's first INCI-certified Human Dermal Papilla Stem Cell Exosome product, validated by ITRI and protected by a US process patent. From follicle, for follicle.">BLxES 髮根活化精華（小灰瓶）是全球首例通過國際INCI認證的人類真皮乳突幹細胞外泌體，由工業技術研究院幹細胞技術驗證，並擁有美國製程專利。源自毛囊用於毛囊，真正的靶向式育髮。適用雄性禿、圓形禿、休止期落髮及植髮後保養。</p>
+    </div>
+    <div class="sg rev" style="transition-delay:.2s">
+      <div class="sc"><div class="sn counter" data-target="114" data-suffix="%">0%</div><div class="slz t" data-zh="毛囊細胞增生率" data-en="Follicle Cell Proliferation">毛囊細胞增生率</div><div class="sle t" data-zh="72小時後" data-en="After 72 Hours">72小時後</div></div>
+      <div class="sc"><div class="sn">4<span style="font-size:.5em;opacity:.7">hr</span></div><div class="slz t" data-zh="滲透至真皮層" data-en="Dermis Penetration">滲透至真皮層</div><div class="sle t" data-zh="經皮吸收實驗" data-en="Transdermal Test">經皮吸收實驗</div></div>
+      <div class="sc"><div class="sn counter" data-target="17" data-suffix="%">0%</div><div class="slz t" data-zh="毛髮量增加" data-en="Hair Volume Increase">毛髮量增加</div><div class="sle t" data-zh="正矽酸 5個月後" data-en="Orthosilicic Acid, 5mo">正矽酸 5個月後</div></div>
+      <div class="sc"><div class="sn counter" data-target="54" data-suffix="%">0%</div><div class="slz t" data-zh="毛囊生長增加" data-en="Follicle Growth">毛囊生長增加</div><div class="sle t" data-zh="vs. Minoxidil 28%" data-en="vs. Minoxidil 28%">vs. Minoxidil 28%</div></div>
+    </div>
+  </div>
+  <div class="fg">
+    <div class="fc rev"><div class="fn">01</div><div class="ftl t" data-zh="新世代靶向式活化技術" data-en="Next-gen Targeted Activation">新世代靶向式活化技術</div><div class="fd2 t" data-zh="以毛囊幹細胞分泌的外泌體為核心，直接傳遞生長訊號至毛乳頭細胞，實現真正的靶向育髮。" data-en="Exosomes from hair follicle stem cells deliver growth signals directly to dermal papilla cells.">以毛囊幹細胞分泌的外泌體為核心，直接傳遞生長訊號至毛乳頭細胞，實現真正的靶向育髮。</div></div>
+    <div class="fc rev" style="transition-delay:.1s"><div class="fn">02</div><div class="ftl t" data-zh="促進毛囊幹細胞自我調控" data-en="Stem Cell Self-Regulation">促進毛囊幹細胞自我調控</div><div class="fd2 t" data-zh="外泌體攜帶的 miRNA 和生長因子，激活毛囊自我修復機制，延長生長期，縮短休止期。" data-en="miRNA and growth factors activate the follicle's self-repair mechanism, extending anagen phase.">外泌體攜帶的 miRNA 和生長因子，激活毛囊自我修復機制，延長生長期，縮短休止期。</div></div>
+    <div class="fc rev" style="transition-delay:.2s"><div class="fn">03</div><div class="ftl t" data-zh="育髮、健髮、養髮一次完成" data-en="Growth + Strength + Nourishment">育髮、健髮、養髮一次完成</div><div class="fd2 t" data-zh="適用雄性禿、圓形禿、休止期落髮和植髮後保養。所有類型落髮強烈建議使用。" data-en="For all hair loss types — androgenetic, areata, telogen effluvium, and post-transplant.">適用雄性禿、圓形禿、休止期落髮和植髮後保養。所有類型落髮強烈建議使用。</div></div>
+  </div>
+  <div class="cs rev">
+    <div class="ct t" data-zh="每一個數字都有憑有據" data-en="Every Claim is Documented">每一個數字都有憑有據</div>
+    <div class="cg">
+      <div class="ci"><div class="cb">INCI</div><div class="cn t" data-zh="國際化妝品成分認證<br>台灣首例" data-en="Intl. Cosmetic Ingredient<br>Certified · Taiwan First">國際化妝品成分認證<br>台灣首例</div></div>
+      <div class="ci"><div class="cb">SGS</div><div class="cn t" data-zh="365項西藥定性<br>全數 N.D." data-en="365 Pharmaceutical<br>Tests · All N.D.">365項西藥定性<br>全數 N.D.</div></div>
+      <div class="ci"><div class="cb">ITRI</div><div class="cn t" data-zh="工業技術研究院<br>幹細胞技術驗證" data-en="Industrial Technology<br>Research Institute">工業技術研究院<br>幹細胞技術驗證</div></div>
+      <div class="ci"><div class="cb">USPTO</div><div class="cn t" data-zh="美國製程專利<br>BLDPES 技術" data-en="US Process Patent<br>BLDPES Technology">美國製程專利<br>BLDPES 技術</div></div>
+    </div>
+  </div>
+  <div class="bas rev">
+    <div class="bat t" data-zh="真實案例紀錄" data-en="Real Case Documentation">真實案例紀錄</div>
+    <div class="bas2 t" data-zh="以下為使用 BLxES 育髮課程之客戶追蹤紀錄（置換為實際客戶照片）" data-en="Client tracking records — replace placeholders with actual client photos">以下為使用 BLxES 育髮課程之客戶追蹤紀錄（置換為實際客戶照片）</div>
+    <div class="bag">
+      <div class="bac"><div class="bap"><div class="bab">BEFORE</div><div class="baa">AFTER</div></div><div class="bai"><div class="bait t" data-zh="75歲 女性 — 休止期落髮" data-en="Female, 75 — Telogen Effluvium">75歲 女性 — 休止期落髮</div><div class="baim">2025/3/8 → 2025/6/15 · 3 months</div></div></div>
+      <div class="bac"><div class="bap"><div class="bab">BEFORE</div><div class="baa">AFTER</div></div><div class="bai"><div class="bait t" data-zh="67歲 男性 — 雄性禿" data-en="Male, 67 — Androgenetic Alopecia">67歲 男性 — 雄性禿</div><div class="baim">2025/5/3 → 2025/6/23 · 50 days</div></div></div>
+      <div class="bac"><div class="bap"><div class="bab">BEFORE</div><div class="baa">AFTER</div></div><div class="bai"><div class="bait t" data-zh="27歲 女性 — 圓形禿" data-en="Female, 27 — Alopecia Areata">27歲 女性 — 圓形禿</div><div class="baim">2025/1/19 → 2025/1/29 · 10 days</div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- INGREDIENTS — 深海藍 -->
+<section id="ingredients">
+  <div class="rev">
+    <div class="sl hair t" data-zh="成分解析" data-en="Ingredient Analysis">成分解析</div>
+    <h2 class="st1 t" data-zh="抗衰 · 回春 · 修復" data-en="Anti-aging · Rejuvenation · Repair">抗衰 · 回春 · 修復</h2>
+    <div class="st2" style="color:var(--hair-c)">Three Elements, Complete Solution</div>
+    <p style="font-family:var(--fzn);font-size:.85rem;line-height:1.95;color:var(--hair-textm);margin-top:.8rem;max-width:520px" class="t" data-zh="BLxES 系列整合三大類育髮關鍵元素，訊號、能量、原料一次到位。" data-en="The BLxES system integrates three essential categories — signal, energy, and material — all in one protocol.">BLxES 系列整合三大類育髮關鍵元素，訊號、能量、原料一次到位。</p>
+  </div>
+  <div class="ig2">
+    <div class="ic rev"><div class="ity t" data-zh="訊號 — 核心外泌體" data-en="Signal — Core Exosome">訊號 — 核心外泌體</div><div class="in">BLDPES</div><div class="inz t" data-zh="人類真皮乳突幹細胞外泌體" data-en="Human Dermal Papilla Stem Cell Exosomes">人類真皮乳突幹細胞外泌體</div><div class="id t" data-zh="全球首例INCI認證。直接傳遞生長訊號，延長毛囊細胞端粒。72小時毛囊細胞增生114%。" data-en="World's first INCI certified. Delivers growth signals directly, extends follicle telomeres. 114% proliferation in 72 hours.">全球首例INCI認證。直接傳遞生長訊號，延長毛囊細胞端粒。72小時毛囊細胞增生114%。</div></div>
+    <div class="ic rev" style="transition-delay:.08s"><div class="ity t" data-zh="原料 — 頭皮結構" data-en="Material — Scalp Structure">原料 — 頭皮結構</div><div class="in">Orthosilicic Acid</div><div class="inz t" data-zh="正矽酸（專利配方）" data-en="Patented Formula">正矽酸（專利配方）</div><div class="id t" data-zh="矽唯一天然可被生物利用的型態。5個月後髮量增加17%，毛囊生長超越Minoxidil達54%。" data-en="The only bioavailable silicon form. 17% hair volume increase after 5 months, 54% follicle growth vs Minoxidil.">矽唯一天然可被生物利用的型態。5個月後髮量增加17%，毛囊生長超越Minoxidil達54%。</div></div>
+    <div class="ic rev" style="transition-delay:.16s"><div class="ity t" data-zh="訊號 — 植物類泌體" data-en="Signal — Plant Vesicles">訊號 — 植物類泌體</div><div class="in">Plant EVs</div><div class="inz t" data-zh="積雪草、馬齒莧、芍藥" data-en="Centella, Portulaca, Paeonia">積雪草、馬齒莧、芍藥</div><div class="id t" data-zh="三種植物外泌體協同，調節頭皮微生物菌相，強化防禦力，減少發炎。" data-en="Three plant vesicles modulating the scalp microbiome, strengthening defenses, reducing inflammation.">三種植物外泌體協同，調節頭皮微生物菌相，強化防禦力，減少發炎。</div></div>
+    <div class="ic rev" style="transition-delay:.22s"><div class="ity t" data-zh="能量 — 微循環" data-en="Energy — Microcirculation">能量 — 微循環</div><div class="in">L-Arginine + Ginkgo</div><div class="inz t" data-zh="精胺酸 + 高濃度銀杏" data-en="Arginine + High-dose Ginkgo">精胺酸 + 高濃度銀杏</div><div class="id t" data-zh="精胺酸促進頭皮微血管擴張，銀杏加速末梢循環，讓毛囊快速均勻吸收養分。" data-en="Arginine promotes capillary dilation; ginkgo accelerates peripheral circulation for rapid nutrient absorption.">精胺酸促進頭皮微血管擴張，銀杏加速末梢循環，讓毛囊快速均勻吸收養分。</div></div>
+    <div class="ic rev" style="transition-delay:.28s"><div class="ity t" data-zh="原料 — 後生元" data-en="Material — Postbiotics">原料 — 後生元</div><div class="in">Postbiotics</div><div class="inz t" data-zh="專利益生菌後生元膠原胜肽" data-en="Patented Postbiotic Collagen Peptides">專利益生菌後生元膠原胜肽</div><div class="id t" data-zh="高活性乳酸菌發酵，將膠原蛋白分解為小分子胜肽，提高經皮吸收率，重建頭皮菌相防線。" data-en="High-activity fermentation breaks collagen into small-molecule peptides for higher transdermal absorption.">高活性乳酸菌發酵，將膠原蛋白分解為小分子胜肽，提高經皮吸收率，重建頭皮菌相防線。</div></div>
+    <div class="ic rev" style="transition-delay:.34s"><div class="ity t" data-zh="能量 — 鋅" data-en="Energy — Zinc">能量 — 鋅</div><div class="in">Glycine Zinc</div><div class="inz t" data-zh="甘胺酸鋅（高吸收型）" data-en="High-absorption Glycine Zinc">甘胺酸鋅（高吸收型）</div><div class="id t" data-zh="吸收率最好的鋅元素，修復髮根組織，輔助控制雄性禿的DHT轉化。" data-en="The most bioavailable zinc form. Repairs hair root tissue and helps control DHT conversion.">吸收率最好的鋅元素，修復髮根組織，輔助控制雄性禿的DHT轉化。</div></div>
+  </div>
+</section>
+
+<!-- SCIENCE — 母品牌玫瑰 -->
+<section id="science" class="stripe-rose">
+  <div class="sl rose t" data-zh="科學實力" data-en="Scientific Credentials">科學實力</div>
+  <h2 class="st1 t" data-zh="每一個主張，都有數據支撐" data-en="Every Claim, Backed by Data">每一個主張，都有數據支撐</h2>
+  <div class="st2" style="color:var(--rose)">Research-grade Evidence · Clinical Documentation</div>
+  <div class="scg">
+    <div class="tl">
+      <div class="ti"><div class="ty">2024 · Oct</div><div class="te t" data-zh="美國製程專利申請" data-en="US Process Patent Filed">美國製程專利申請</div><div class="td t" data-zh="BLDPES 製程專利正式向美國專利商標局提交，申請編號 US 63/710,017" data-en="BLDPES process patent filed with USPTO, Application No. US 63/710,017">BLDPES 製程專利正式向美國專利商標局提交，申請編號 US 63/710,017</div></div>
+      <div class="ti"><div class="ty">2025 · Nov</div><div class="te t" data-zh="國際INCI認證成功" data-en="INCI Certification Achieved">國際INCI認證成功</div><div class="td t" data-zh="台灣首例以人類真皮乳突幹細胞外泌體獲得INCI認證，Monograph ID: 40929" data-en="Taiwan's first INCI certification for Human Dermal Papilla Stem Cell Exosomes. Monograph ID: 40929">台灣首例以人類真皮乳突幹細胞外泌體獲得INCI認證，Monograph ID: 40929</div></div>
+      <div class="ti"><div class="ty">ITRI · 工研院</div><div class="te t" data-zh="幹細胞技術與功能性評估" data-en="Stem Cell Technology Validation">幹細胞技術與功能性評估</div><div class="td t" data-zh="國家級研究單位驗證，確認72小時毛囊細胞增生114%，4小時滲透率達27.8%。" data-en="National research institute validation: 114% follicle proliferation in 72hr, 27.8% transdermal penetration at 4hr.">國家級研究單位驗證，確認72小時毛囊細胞增生114%，4小時滲透率達27.8%。</div></div>
+      <div class="ti"><div class="ty">SGS · 超微量實驗室</div><div class="te t" data-zh="365項西藥定性全數通過" data-en="365 Pharmaceutical Tests Cleared">365項西藥定性全數通過</div><div class="td t" data-zh="365項西藥定性分析，全數結果 N.D.（未檢出），無西藥無重金屬。" data-en="365 pharmaceutical qualitative tests — all N.D. (not detected). No pharmaceuticals, no heavy metals.">365項西藥定性分析，全數結果 N.D.（未檢出），無西藥無重金屬。</div></div>
+    </div>
+    <div class="dv">
+      <div class="db"><div class="dbh"><span class="dbl t" data-zh="BLDPES — 毛囊細胞增生率（72hr）" data-en="BLDPES — Follicle Proliferation (72hr)">BLDPES — 毛囊細胞增生率（72hr）</span><span class="dbv">114%</span></div><div class="dbt"><div class="dbf" data-width="100"></div></div></div>
+      <div class="db"><div class="dbh"><span class="dbl t" data-zh="正矽酸 — 毛囊生長增加" data-en="Orthosilicic Acid — Follicle Growth">正矽酸 — 毛囊生長增加</span><span class="dbv">+54%</span></div><div class="dbt"><div class="dbf" data-width="47"></div></div></div>
+      <div class="db"><div class="dbh"><span class="dbl t" data-zh="Minoxidil（對照組）" data-en="Minoxidil (Control)">Minoxidil（對照組）</span><span class="dbv" style="color:var(--textl)">+28%</span></div><div class="dbt"><div class="dbf" data-width="25" style="background:linear-gradient(90deg,var(--rose-l),#c899aa)"></div></div></div>
+      <div class="db"><div class="dbh"><span class="dbl t" data-zh="正矽酸 — 5個月後髮量增加" data-en="Orthosilicic Acid — Hair Volume">正矽酸 — 5個月後髮量增加</span><span class="dbv">+17%</span></div><div class="dbt"><div class="dbf" data-width="15"></div></div></div>
+      <div class="db"><div class="dbh"><span class="dbl t" data-zh="BLDPES — 4小時經皮滲透率" data-en="BLDPES — 4hr Transdermal Rate">BLDPES — 4小時經皮滲透率</span><span class="dbv">27.8%</span></div><div class="dbt"><div class="dbf" data-width="24"></div></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT — 粉玫瑰 -->
+<section id="contact">
+  <div class="cbg"></div>
+  <div class="cc rev">
+    <div class="sl rose" style="justify-content:center"><span class="t" data-zh="成為合作夥伴" data-en="Partnership">成為合作夥伴</span></div>
+    <h2 class="ctz t" data-zh="讓您的客戶體驗細胞級修護" data-en="Offer Your Clients Cellular-Level Care">讓您的客戶體驗細胞級修護</h2>
+    <div class="cte">Es Bellezza Partnership Program</div>
+    <p class="cde t" data-zh="適合醫美診所、護膚中心、生髮機構。完整產品培訓、話術支援、行銷素材，讓您輕鬆導入科學驗證的育髮與護膚體系。" data-en="For medical aesthetic clinics, skincare centers, and hair restoration institutes. Complete training, consultation scripts, and marketing materials.">適合醫美診所、護膚中心、生髮機構。完整產品培訓、話術支援、行銷素材，讓您輕鬆導入科學驗證的育髮與護膚體系。</p>
+    <div class="cms">
+      <a href="mailto:esbellezza.tw@gmail.com" class="cm">✉ esbellezza.tw@gmail.com</a>
+      <a href="#" class="cm t" data-zh="📱 LINE 洽詢" data-en="📱 LINE Inquiry">📱 LINE 洽詢</a>
+      <a href="#" class="cm t" data-zh="📋 申請產品資料" data-en="📋 Request Product Info">📋 申請產品資料</a>
+    </div>
+    <div class="gd"></div>
+    <p style="font-family:var(--fzn);font-size:.72rem;color:var(--textm)" class="t" data-zh="華宸科技美容有限公司 · 臺中市南區忠明南路758號14樓 · 0901-441913" data-en="Hua Chen Technology Beauty Co., Ltd. · 14F, No.758, Zhongming S. Rd., South Dist., Taichung">華宸科技美容有限公司 · 臺中市南區忠明南路758號14樓 · 0901-441913</p>
+  </div>
+</section>
+
+<footer>
+  <div>
+    <div class="fb2">Es Bellezza</div>
+    <div style="font-family:var(--fzs);font-size:.68rem;color:var(--textm);margin-top:.3rem;letter-spacing:.2em">艾絲蒔莉莎 · Made in Taiwan</div>
+  </div>
+  <div style="display:flex;gap:1rem;align-items:center">
+    <div style="width:8px;height:8px;border-radius:50%;background:var(--hair-c)" title="BLxES 育髮 · 深海藍"></div>
+    <div style="width:8px;height:8px;border-radius:50%;background:var(--skin-c)" title="護膚 · 薰衣草紫"></div>
+    <div style="width:8px;height:8px;border-radius:50%;background:var(--well-c)" title="口服 · 森林綠"></div>
+  </div>
+  <div class="fi">
+    <div class="t" data-zh="醫學 · 營養學 · 生技" data-en="Medicine · Nutrition · Biotechnology">醫學 · 營養學 · 生技</div>
+    <div class="t" data-zh="© 2025 Es Bellezza · 華宸科技美容有限公司" data-en="© 2025 Es Bellezza · Hua Chen Technology Beauty Co., Ltd.">© 2025 Es Bellezza · 華宸科技美容有限公司</div>
+  </div>
+</footer>
+
+<script>
+let lang='zh';
+function sl(l){
+  lang=l;
+  document.querySelectorAll('.t[data-zh]').forEach(el=>{
+    const v=l==='zh'?el.dataset.zh:el.dataset.en;
+    if(v!==undefined&&v!=='')el.innerHTML=v;
+  });
+  document.querySelectorAll('.lb').forEach(b=>b.classList.remove('act'));
+  document.querySelectorAll('.lb')[l==='zh'?0:1].classList.add('act');
+  localStorage.setItem('esl',l);
+}
+function ac(el){
+  const t=parseInt(el.dataset.target),s=el.dataset.suffix||'',d=1800,st=performance.now();
+  function u(n){const e=n-st,p=Math.min(e/d,1),q=1-Math.pow(1-p,3);el.textContent=Math.round(q*t)+s;if(p<1)requestAnimationFrame(u);}
+  requestAnimationFrame(u);
+}
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(e=>{
+    if(!e.isIntersecting)return;
+    const el=e.target;
+    if(el.classList.contains('rev'))el.classList.add('vis');
+    if(el.classList.contains('counter')){ac(el);obs.unobserve(el);}
+    if(el.classList.contains('ti'))el.classList.add('vis');
+    if(el.classList.contains('db')){
+      el.classList.add('vis');
+      const b=el.querySelector('.dbf');
+      if(b)setTimeout(()=>{b.style.width=b.dataset.width+'%'},200);
+    }
+  });
+},{threshold:.2});
+document.querySelectorAll('.rev,.counter,.ti,.db').forEach(el=>obs.observe(el));
+document.addEventListener('DOMContentLoaded',()=>{sl(localStorage.getItem('esl')||'zh');});
+window.addEventListener('scroll',()=>{
+  const n=document.querySelector('nav');
+  n.style.padding=window.scrollY>50?'.8rem 5%':'1.2rem 5%';
+});
+</script>
+</body>
+</html>
